@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Philadelphia Inquirer — Lindsay Liu</title>
+  <meta name="description" content="Local news feature for The Philadelphia Inquirer." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora&family=Raleway&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="pj">
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <nav class="tabs" aria-label="Sections">
+        <span class="tabs-group">
+          <a class="tab is-on" href="index.html" aria-current="page">Projects</a>
+          <a class="tab" href="index.html#play">Play</a>
+        </span>
+        <a class="tab" href="index.html#about">About</a>
+      </nav>
+      <a class="brand" href="index.html" aria-label="Lindsay Liu — home"><img src="images/logo.png" alt="" /></a>
+    </div>
+  </header>
+
+  <main class="pj-main">
+    <section class="pj-intro pj-intro--meta-bottom">
+      <div class="pj-side">
+        <h1 class="h1">Philadelphia Inquirer</h1>
+        <p class="body">Local on the App: a UX Club @ NYU project with The Philadelphia Inquirer to bring local news, events and places into one easy-to-find spot in the Inquirer’s app.</p>
+        <dl class="pj-meta">
+          <div><dt>Timeline</dt><dd>Sep 2026 – Dec 2026</dd></div>
+          <div><dt>Role</dt><dd>UX research &amp; design</dd></div>
+          <div><dt>Collaborators</dt><dd>Zoë Waechter, Kia Bai, Amanda Zhang, Lindsay Liu, Clara Yue</dd></div>
+          <div><dt>Type</dt><dd>Contract</dd></div>
+        </dl>
+      </div>
+      <div class="pj-col">
+        <div class="pj-hero"><img src="images/projects/inquirer/Philly_cover.gif" alt="The Philadelphia Inquirer app: a finger taps through the Near me card, a local story and the bookmark" /></div>
+      </div>
+    </section>
+
+    <div class="pj-body">
+      <aside class="pj-side">
+        <nav class="pj-toc caption" aria-label="On this page">
+          <p>On this page</p>
+          <ol>
+            <li><a href="#problem">Problem</a></li>
+            <li><a href="#final-design">Final design</a></li>
+            <li><a href="#role">Lindsay’s role</a></li>
+            <li><a href="#prototype">Team prototype</a></li>
+            <li><a href="#takeaways">Takeaways</a></li>
+          </ol>
+        </nav>
+      </aside>
+      <div class="pj-col pj-sections">
+        <section class="pj-section" id="problem">
+          <p class="pj-label">Problem</p>
+          <h2 class="pj-title">The Inquirer already covers your town. How can we make it easy to find?</h2>
+          <div class="body"><p>The Philadelphia Inquirer already publishes news and events for local communities across the region, yet readers struggle to find what is happening near them. Local coverage sits buried deep within the home page, and filtering to a specific area requires navigating through multiple settings just to find and set up. Because local discovery takes too much effort, relevant stories, events, and places right around the corner remain hard to reach. We set out to help readers access their local news and events in a single tap.</p></div>
+        </section>
+        <section class="pj-section" id="final-design">
+          <p class="pj-label">Final design</p>
+          <h2 class="pj-title">We built a ‘Near Me’ card, local tab, and dedicated local page for the mobile app, allowing readers to explore nearby news, events, and places in one tap.</h2>
+          <div class="body"><p>We structured the ‘Near Me’ card on Home to adapt to the reader over time: on a first visit, it prompts for their area, and on return visits, it surfaces local weather, nearby stories, and upcoming events. Tapping the local tab opens a dedicated local page that brings together local news, events, and places on an interactive map. We organized these elements to remove setup friction upfront and help readers move effortlessly from quick daily check-ins to deeper local exploration.</p></div>
+          <div class="pj-readers">
+            <figure class="pj-reader"><figcaption>New readers</figcaption><div class="pj-reader-crop"><img src="images/projects/inquirer/inquirer-new-reader.gif" alt="A new reader sets their area in the Near me card, then explores the local page" loading="lazy" /></div></figure>
+            <figure class="pj-reader"><figcaption>Returning readers</figcaption><div class="pj-reader-crop"><img src="images/projects/inquirer/inquirer-returning-reader.gif" alt="A returning reader sees local weather, stories and events in the Near me card, then opens the local page" loading="lazy" /></div></figure>
+          </div>
+        </section>
+        <section class="pj-section" id="role">
+          <p class="pj-label">Lindsay’s role</p>
+          <h2 class="pj-title">Reader Insights to Independent Direction and Final Screens</h2>
+          <div class="body"><p>I led the reader survey, co-created the empathy map, explored an independent design direction, and refined the final screens based on usability testing.</p><p>I focused on user research and translating findings into early prototype requirements. I led the reader survey, co-developed the empathy map, and evaluated how passive social discovery, manual area selection, and high-demand local features (food guides, events, and maps) should shape our initial concepts.</p></div>
+          <div class="pj-fig-pair">
+            <figure class="pj-fig pj-fig--clear"><figcaption>Extras beyond the news</figcaption><img src="images/projects/inquirer/survey-extras.png" alt="Survey results for extras readers want beyond the news: food guides 68%, events calendar 59%, interactive maps 57%, community forums 49%" loading="lazy" /></figure>
+            <figure class="pj-fig pj-fig--clear"><figcaption>Map or list for local features?</figcaption><img src="images/projects/inquirer/survey-map-list.png" alt="Pie chart: 78% of readers prefer a map for local features, over a list or both" loading="lazy" /></figure>
+          </div>
+          <h3 class="pj-title pj-title--sm">Lindsay’s initial prototype direction</h3>
+          <div class="body"><p>Each teammate explored an independent design direction early on. In mine, I translated research-informed concepts into screens and introduced an integrated call-to-action tab on the home page, giving users a view of suggested content and an alternate entry point into the local experience outside the main tab bar. We carried that CTA feature into both our A/B prototype and final prototype, and collaborated with teammates to refine the final UI after user testing.</p></div>
+          <div class="pj-directions">
+            <figure class="pj-direction"><figcaption>Clara</figcaption><img src="images/projects/inquirer/direction-clara.png" alt="Clara’s direction" loading="lazy" /></figure>
+            <figure class="pj-direction"><figcaption>Kia</figcaption><img src="images/projects/inquirer/direction-kia.png" alt="Kia’s direction: an events map with an event card for the Devon Elementary Dragon Dash" loading="lazy" /></figure>
+            <figure class="pj-direction pj-direction--main"><figcaption>Lindsay</figcaption><img src="images/projects/inquirer/Five directions Lindsay.gif" alt="My direction: scrolling Home in the Inquirer app, then opening a Near you map of local events" loading="lazy" /></figure>
+            <figure class="pj-direction"><figcaption>Amanda</figcaption><img src="images/projects/inquirer/direction-amanda.png" alt="Amanda’s direction" loading="lazy" /></figure>
+            <figure class="pj-direction"><figcaption>Zoë</figcaption><img src="images/projects/inquirer/direction-zoe.png" alt="Zoë’s direction" loading="lazy" /></figure>
+          </div>
+        </section>
+        <section class="pj-section" id="prototype">
+          <p class="pj-label">Team prototype</p>
+          <h2 class="pj-title">Individual Ideas to Two Prototypes to One Final Build: Blending Our Local Exploration</h2>
+          <div class="body"><p>We combined the strongest elements from each teammate’s exploration into two distinct prototypes. A standout from my screen was the home-page CTA tab, a feature the Philadelphia team loved because it gives users a preview of top local news and an alternate way to enter the local home page.</p></div>
+          <div class="pj-readers">
+            <figure class="pj-reader"><figcaption>Version A</figcaption><img class="pj-screen" src="images/projects/inquirer/prototype-version-a.gif" alt="Version A prototype: the Local tab for Fishtown, with top stories and upcoming events" loading="lazy" /></figure>
+            <figure class="pj-reader"><figcaption>Version B</figcaption><img class="pj-screen" src="images/projects/inquirer/prototype-version-b.gif" alt="Version B prototype walkthrough" loading="lazy" /></figure>
+          </div>
+          <h3 class="pj-title pj-title--sm">Preference testing</h3>
+          <div class="body"><p>Testing both prototypes with 26 users from The Philadelphia Inquirer showed strong value in elements from each version, leading us to combine the two directions rather than pick just one.</p></div>
+          <div class="pj-change">
+            <p class="pj-change-text">Readers liked A’s Home and B’s local page</p>
+            <div class="pj-readers">
+              <figure class="pj-reader"><figcaption>Version A</figcaption><video class="pj-screen" src="images/projects/inquirer/pt-ab-a-home.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Version A Home screen"></video></figure>
+              <figure class="pj-reader"><figcaption>Version B</figcaption><video class="pj-screen" src="images/projects/inquirer/pt-ab-b-local.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Version B local page"></video></figure>
+            </div>
+          </div>
+          <div class="pj-change">
+            <p class="pj-change-text">The ‘Near Me’ card moved up and got clearer</p>
+            <div class="pj-readers pj-readers--three">
+              <figure class="pj-reader"><figcaption>Before</figcaption><video class="pj-screen" src="images/projects/inquirer/pt-nearme-before.mp4" autoplay muted loop playsinline preload="metadata" aria-label="The Near Me card before testing"></video></figure>
+              <figure class="pj-reader"><figcaption>After, first visit</figcaption><video class="pj-screen" src="images/projects/inquirer/pt-nearme-first.mp4" autoplay muted loop playsinline preload="metadata" aria-label="The Near Me card after testing, on a first visit"></video></figure>
+              <figure class="pj-reader"><figcaption>After, coming back</figcaption><video class="pj-screen" src="images/projects/inquirer/pt-nearme-back.mp4" autoplay muted loop playsinline preload="metadata" aria-label="The Near Me card after testing, when coming back"></video></figure>
+            </div>
+          </div>
+          <div class="pj-change">
+            <p class="pj-change-text">The full map now has a clearer and more intuitive back button</p>
+            <div class="pj-readers">
+              <figure class="pj-reader"><figcaption>Before</figcaption><video class="pj-screen" src="images/projects/inquirer/pt-map-before.mp4" autoplay muted loop playsinline preload="metadata" aria-label="The full map before testing"></video></figure>
+              <figure class="pj-reader"><figcaption>After</figcaption><video class="pj-screen" src="images/projects/inquirer/pt-map-after.mp4" autoplay muted loop playsinline preload="metadata" aria-label="The full map after testing, with a way back"></video></figure>
+            </div>
+          </div>
+        </section>
+        <section class="pj-section" id="takeaways">
+          <p class="pj-label">Takeaways</p>
+          <div class="pj-takeaways pj-takeaways--three">
+            <div class="pj-take pj-take--wide">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h8a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h8"/></svg></span>
+              <p class="pj-take-title">Prototyping from start to end</p>
+              <p class="pj-take-body">This was my first time taking a prototype through every stage with a real client, from research to testing, and learning the design tools behind each one. Designing for an established publication taught me to work within its system rather than start fresh.</p>
+            </div>
+            <p class="pj-take-group">Future</p>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l9 6-9 6z"/><path d="M3 9h3M3 15h3"/></svg></span>
+              <p class="pj-take-title">Motion design</p>
+              <p class="pj-take-body">Design the UI animations so the Near me card and map feel alive.</p>
+            </div>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+              <p class="pj-take-title">Web</p>
+              <p class="pj-take-body">Bring the local experience to the Inquirer’s website.</p>
+            </div>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span>
+              <p class="pj-take-title">Working with engineers</p>
+              <p class="pj-take-body">Check what’s feasible with engineers before handoff.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <nav class="pj-next caption" aria-label="More projects">
+      <a href="index.html">← All work</a>
+      <a href="scent.html">Next: The Business of Scent →</a>
+    </nav>
+  </main>
+
+  <!-- Footer: Figma "Footer" (181:1097). One blurred, grainy blue circle that eases after the mouse -->
+  <footer class="footer" id="footer">
+    <img class="footer-blob" id="footerBlob" src="images/footer/footer-blob.svg" alt="" aria-hidden="true" />
+    <div class="footer-content">
+      <div class="footer-left">
+        <p class="h2">Made with coffees across NYC</p>
+        <p class="caption">Updated: December 2026</p>
+      </div>
+      <div class="footer-right">
+        <p class="h1">Let’s get in touch!</p>
+        <div class="footer-links caption">
+          <a href="mailto:lindsayliu@nyu.edu" data-link="email">Email</a>
+          <a href="#" data-link="linkedin">LinkedIn</a>
+          <a href="#" data-link="resume">Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="project.js"></script>
+</body>
+</html>

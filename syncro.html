@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Syncro — Lindsay Liu</title>
+  <meta name="description" content="Syncro: warm introductions between students and real estate professionals, before the conference starts." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora&family=Raleway&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="pj sy">
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <nav class="tabs" aria-label="Sections">
+        <span class="tabs-group">
+          <a class="tab is-on" href="index.html" aria-current="page">Projects</a>
+          <a class="tab" href="index.html#play">Play</a>
+        </span>
+        <a class="tab" href="index.html#about">About</a>
+      </nav>
+      <a class="brand" href="index.html" aria-label="Lindsay Liu — home"><img src="images/logo.png" alt="" /></a>
+    </div>
+  </header>
+
+  <!-- Every mint box is a placeholder. To fill one, replace the whole <div class="sy-shot"> (phone screen) or
+       <div class="sy-wide"> (wide picture) with <img class="sy-shot" src="images/projects/syncro/…" alt="…" />
+       or <img class="sy-wide" … />. A <video> works the same way. Labels name the Figma frame that belongs there. -->
+  <main class="pj-main">
+    <section class="pj-intro pj-intro--meta-bottom">
+      <div class="pj-side">
+        <h1 class="h1">Syncro</h1>
+        <p class="body">Conference introductions made warm, mutual, and human. Syncro is a mobile app that helps students and real estate professionals see who’s in the room, connect with context, and turn crowded events into booked coffee chats.</p>
+        <dl class="pj-meta">
+          <div><dt>Timeline</dt><dd>Nov 2026 - Dec 2026 (4 Weeks)</dd></div>
+          <div><dt>Role</dt><dd>Sole UX Designer and Researcher</dd></div>
+        </dl>
+      </div>
+      <div class="pj-col">
+        <div class="pj-hero"><div class="sy-cover"><video src="images/projects/syncro/cover.mp4" poster="images/projects/syncro/cover-poster.jpg" width="1520" height="960" autoplay muted loop playsinline aria-label="Syncro app, two phones side by side: a student filters attendees and finds someone to message, while a professional suggests another time for a coffee chat"></video><span class="sy-cap sy-cap--student" aria-hidden="true">Student View</span><span class="sy-cap sy-cap--pro" aria-hidden="true">Professional View</span></div></div>
+      </div>
+    </section>
+
+    <div class="pj-body">
+      <aside class="pj-side">
+        <nav class="pj-toc caption" aria-label="On this page">
+          <p>On this page</p>
+          <ol>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#solution">Solution</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#design">Design process</a></li>
+            <li><a href="#takeaways">Takeaways</a></li>
+          </ol>
+        </nav>
+      </aside>
+      <div class="pj-col pj-sections">
+        <section class="pj-section" id="overview">
+          <p class="pj-label">Overview</p>
+          <h2 class="pj-title">At real estate conferences, students can’t see who’s there and professionals get swarmed, so the conversations that matter rarely happen.</h2>
+          <div class="body"><p>Students face a hidden attendee list, scattered speaker info and breaks too short to start a real conversation. Professionals get generic “I’d love to learn about your career” asks that use up their limited time. I designed Syncro to move the introduction to the days before the event.</p></div>
+          <div class="sy-people">
+            <div class="sy-person sy-person--student">
+              <p class="sy-role sy-role--student">Student</p>
+              <h3 class="pj-title pj-title--sm">Maya, real estate junior</h3>
+              <p class="pj-change-text">“I can’t see who attends, they can’t see or remember me.”</p>
+              <p class="body">Researches speakers the week before, then freezes when the person she hoped to meet is swarmed after a panel.</p>
+            </div>
+            <div class="sy-person sy-person--pro">
+              <p class="sy-role sy-role--pro">Professional</p>
+              <h3 class="pj-title pj-title--sm">Jose, analyst and alum</h3>
+              <p class="pj-change-text">“It’s obvious when students want something from me, but my time is limited.”</p>
+              <p class="body">Wants prepared students with a real reason to talk, and a straightforward way to say yes or not now.</p>
+            </div>
+          </div>
+          <p class="body">The colors carry through the case study, as they do in the app: yellow is the student’s view, and green is the professional’s.</p>
+        </section>
+
+        <section class="pj-section" id="solution">
+          <p class="pj-label">Solution</p>
+          <h2 class="pj-title">A guided, time-based way to meet before the event</h2>
+          <div class="sy-view sy-view--student" id="student">
+            <p class="sy-role sy-role--student">Student view</p>
+            <h3 class="pj-title pj-title--sm">Students can filter to find professionals and write a warm intro</h3>
+            <ol class="sy-flow sy-flow--3">
+              <li>
+                <div class="sy-shot" role="img" aria-label="Placeholder: B2 Search &amp; Filters"><span>B2 Search &amp; Filters</span></div>
+                <div class="sy-step"><h4 class="pj-step-title">Find your people</h4><p class="body">Filter attendees by role, school or company, and interests.</p></div>
+              </li>
+              <li>
+                <div class="sy-shot" role="img" aria-label="Placeholder: C3.1-Message Guide"><span>C3.1-Message Guide</span></div>
+                <div class="sy-step"><h4 class="pj-step-title">Write, part by part</h4><p class="body">Who you are, why you’re connecting, and what interests you about them.</p></div>
+              </li>
+              <li>
+                <div class="sy-shot" role="img" aria-label="Placeholder: C4.3 – Delivered"><span>C4.3 – Delivered</span></div>
+                <div class="sy-step"><h4 class="pj-step-title">Delivered, with a timeline</h4><p class="body">A clear confirmation of when the professional will see it.</p></div>
+              </li>
+            </ol>
+          </div>
+          <div class="sy-view sy-view--pro" id="professional">
+            <p class="sy-role sy-role--pro">Professional view</p>
+            <h3 class="pj-title pj-title--sm">Professionals see their best matches first, and answer in one tap</h3>
+            <ol class="sy-flow sy-flow--3">
+              <li>
+                <div class="sy-shot" role="img" aria-label="Placeholder: D1 - Messages_locked"><span>D1 - Messages_locked</span></div>
+                <div class="sy-step"><h4 class="pj-step-title">Quiet until it matters</h4><p class="body">A countdown shows exactly when messages open.</p></div>
+              </li>
+              <li>
+                <div class="sy-shot" role="img" aria-label="Placeholder: D3 · Prof_Inbox"><span>D3 · Prof_Inbox</span></div>
+                <div class="sy-step"><h4 class="pj-step-title">Best matches first</h4><p class="body">Most in common, most tailored and same school lead the inbox.</p></div>
+              </li>
+              <li>
+                <div class="sy-shot" role="img" aria-label="Placeholder: D5 – Reply / conversation"><span>D5 – Reply / conversation</span></div>
+                <div class="sy-step"><h4 class="pj-step-title">Accept, or not now</h4><p class="body">Their calendar context sits right on the coffee chat request.</p></div>
+              </li>
+            </ol>
+          </div>
+          <div class="sy-moment">
+            <div class="sy-moment-text">
+              <p class="sy-role sy-role--pro">Professional view</p>
+              <h3 class="pj-title pj-title--sm">Saying “not now” without closing the door</h3>
+            </div>
+            <div class="sy-panel sy-panel--pro"><div class="sy-shot" role="img" aria-label="Placeholder: D5.3 – Not now (popup)"><span>D5.3 – Not now (popup)</span></div></div>
+          </div>
+          <div class="sy-day" id="conference-day">
+            <p class="pj-label">Conference day</p>
+            <h3 class="pj-title pj-title--sm">Once messaging opens, Home becomes the planner</h3>
+            <div class="sy-pair">
+              <figure><p class="sy-role sy-role--student">Student view</p><div class="sy-panel sy-panel--student"><div class="sy-shot" role="img" aria-label="Placeholder: F1 – Home · Student"><span>F1 – Home · Student</span></div></div></figure>
+              <figure><p class="sy-role sy-role--pro">Professional view</p><div class="sy-panel sy-panel--pro"><div class="sy-shot" role="img" aria-label="Placeholder: F2 – Home · Professional"><span>F2 – Home · Professional</span></div></div></figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="pj-section" id="research">
+          <p class="pj-label">Research</p>
+          <h2 class="pj-title">Mapping the conference from both sides, and what Syncro changes</h2>
+          <div class="body"><p>I mapped the journey for both roles, and the low points line up. Before the event nobody can see each other, and at the event everyone competes for the same few minutes. The blueprint sets each stage today against the same stage with Syncro.</p></div>
+          <table class="sy-bp">
+            <caption>Service blueprint: the conference today and with Syncro</caption>
+            <thead><tr><td></td><th scope="col">Before the event</th><th scope="col">Finding people</th><th scope="col">Talking</th><th scope="col">Following up</th></tr></thead>
+            <tbody class="sy-bp--student">
+              <tr class="sy-bp-group"><th scope="rowgroup" colspan="5"><span class="sy-role sy-role--student">Student · Maya</span></th></tr>
+              <tr class="sy-bp-today"><th scope="row">Today</th><td data-stage="Before the event">The attendee list is hidden. “I can’t see them, they can’t see me.”</td><td data-stage="Finding people">Speaker info is scattered across emails, LinkedIn and Google.</td><td data-stage="Talking">Speakers are swarmed after panels, and it’s awkward to interrupt.</td><td data-stage="Following up">She forgets who said what, and follow-ups get ignored.</td></tr>
+              <tr class="sy-bp-with"><th scope="row">With Syncro</th><td data-stage="Before the event">She browses the attendee list early and writes a guided, 3-part intro.</td><td data-stage="Finding people">She filters by role, school or company, and interests.</td><td data-stage="Talking">She arrives with a coffee chat booked: a person, a time and a place.</td><td data-stage="Following up">The intro, the chat and the replies stay in one thread.</td></tr>
+            </tbody>
+            <tbody class="sy-bp--pro">
+              <tr class="sy-bp-group"><th scope="rowgroup" colspan="5"><span class="sy-role sy-role--pro">Professional · Jose</span></th></tr>
+              <tr class="sy-bp-today"><th scope="row">Today</th><td data-stage="Before the event">No idea who wants to connect, or why.</td><td data-stage="Finding people">His time is split between alumni and new students.</td><td data-stage="Talking">Transactional chats with unprepared students.</td><td data-stage="Following up">Accept-first LinkedIn requests and vague cold emails.</td></tr>
+              <tr class="sy-bp-with"><th scope="row">With Syncro</th><td data-stage="Before the event">His inbox stays quiet until 3 days before.</td><td data-stage="Finding people">The best matches come first, with the reason they match.</td><td data-stage="Talking">He already knows who he’s meeting and what they want to ask.</td><td data-stage="Following up">He replies in one tap, with her intro right there for context.</td></tr>
+            </tbody>
+            <tbody class="sy-bp--system">
+              <tr class="sy-bp-group"><th scope="rowgroup" colspan="5"><span class="sy-role sy-role--system">Behind the scenes</span></th></tr>
+              <tr class="sy-bp-system"><th scope="row">What Syncro does</th><td data-stage="Before the event">Publishes the attendee list and holds messages until they unlock.</td><td data-stage="Finding people">Ranks intros by shared interests and how tailored they are.</td><td data-stage="Talking">Checks requests against the day’s schedule and confirms the time.</td><td data-stage="Following up">Keeps each profile, intro and conversation together.</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="pj-section pj-section--sub" id="how-might-we">
+          <p class="pj-label">How might we</p>
+          <h3 class="pj-title pj-title--sm">Three questions that shaped the product</h3>
+          <div class="sy-hmw">
+            <div class="sy-person sy-person--student"><p class="sy-role sy-role--student">For students</p><p class="pj-change-text">How might we help students build a warm introduction before the conference, so they don’t compete with crowds during short breaks?</p></div>
+            <div class="sy-person sy-person--pro"><p class="sy-role sy-role--pro">For professionals</p><p class="pj-change-text">How might we help busy professionals understand a student’s goals and intent before agreeing to connect?</p></div>
+            <div class="sy-person sy-person--both"><p class="sy-role sy-role--both">For both</p><p class="pj-change-text">How might we help both sides see each other before the event, so conversations feel natural rather than like cold pitches?</p></div>
+          </div>
+        </section>
+
+        <section class="pj-section" id="design">
+          <p class="pj-label">Design process</p>
+          <h2 class="pj-title">Same app, two mindsets</h2>
+          <div class="sy-people">
+            <div class="sy-person sy-person--student">
+              <p class="sy-role sy-role--student">Students · Guided</p>
+              <dl class="sy-principles body">
+                <div><dt>One step at a time</dt><dd>The first message is split into three short parts.</dd></div>
+                <div><dt>Show, then ask</dt><dd>Example answers come before every prompt.</dd></div>
+                <div><dt>Make it feel safe</dt><dd>Each reach-out is confirmed and celebrated.</dd></div>
+              </dl>
+            </div>
+            <div class="sy-person sy-person--pro">
+              <p class="sy-role sy-role--pro">Professionals · Concise</p>
+              <dl class="sy-principles body">
+                <div><dt>Best first</dt><dd>The top 3 matches lead, and the rest wait one tap away.</dd></div>
+                <div><dt>One-tap decisions</dt><dd>Accept, say not now or reply in a single action.</dd></div>
+                <div><dt>Scan, don’t read</dt><dd>Chips and icons, not paragraphs.</dd></div>
+              </dl>
+            </div>
+          </div>
+        </section>
+        <section class="pj-section pj-section--sub" id="inclusive-design">
+          <p class="pj-label">Inclusive design</p>
+          <h3 class="pj-title pj-title--sm">Designing for students without a network</h3>
+          <div class="body"><p>Students who’ve been coached on the unwritten rules get through a professional’s quick screen. First-gen, transfer and international students often haven’t been. If Syncro only rewarded polish, it would widen the gap it’s meant to close.</p></div>
+          <dl class="sy-four body">
+            <div><dt>Teach the unwritten rules</dt><dd>Every step of the intro has an example and a plain-language tip.</dd></div>
+            <div><dt>Rank effort, not prestige</dt><dd>Matches weigh a tailored message and shared interests, never school ranking or GPA.</dd></div>
+            <div><dt>Welcome any photo</dt><dd>No professional headshot needed, and stickers add personality on top.</dd></div>
+            <div><dt>Prepare before the room</dt><dd>The list goes live early, so students reach out before facing a crowded hallway.</dd></div>
+          </dl>
+        </section>
+        <section class="pj-section pj-section--sub" id="design-system">
+          <p class="pj-label">Design system</p>
+          <div class="sy-wide" role="img" aria-label="Placeholder: Design system: type, role colors, components"><span>Design system: type, role colors, components</span></div>
+        </section>
+        <section class="pj-section pj-section--sub" id="iterations">
+          <p class="pj-label">Iterations</p>
+          <h3 class="pj-title pj-title--sm">From grayscale wireframes to a calm, scannable system</h3>
+          <div class="sy-evolve">
+            <p class="sy-role sy-role--student">Student view</p>
+            <div class="body"><p>The structure of Attendees held, but the hierarchy changed. A clear header, selected states and headshots made the list feel like people.</p></div>
+            <div class="sy-ba"><figure><div class="sy-panel sy-panel--student"><div class="sy-shot" role="img" aria-label="Placeholder: Attendees wireframe"><span>Attendees wireframe</span></div></div><figcaption>Wireframe</figcaption></figure><figure><div class="sy-panel sy-panel--student"><div class="sy-shot" role="img" aria-label="Placeholder: B2 Search &amp; Filters"><span>B2 Search &amp; Filters</span></div></div><figcaption>Final</figcaption></figure></div>
+          </div>
+          <div class="sy-evolve">
+            <p class="sy-role sy-role--pro">Professional view</p>
+            <div class="body"><p>In the inbox, a flat list of messages became swipeable match cards that put the strongest intros first.</p></div>
+            <div class="sy-ba"><figure><div class="sy-panel sy-panel--pro"><div class="sy-shot" role="img" aria-label="Placeholder: Best matches wireframe"><span>Best matches wireframe</span></div></div><figcaption>Wireframe</figcaption></figure><figure><div class="sy-panel sy-panel--pro"><div class="sy-shot" role="img" aria-label="Placeholder: D3 · Prof_Inbox"><span>D3 · Prof_Inbox</span></div></div><figcaption>Final</figcaption></figure></div>
+          </div>
+        </section>
+        <section class="pj-section pj-section--sub" id="feedback">
+          <p class="pj-label">Feedback</p>
+          <h3 class="pj-title pj-title--sm">What critique and user testing changed</h3>
+          <table class="sy-fb">
+            <thead><tr><th scope="col">What I heard</th><th scope="col">What changed</th></tr></thead>
+            <tbody>
+              <tr><td data-label="What I heard">What happens to a student if a professional declines?</td><td data-label="What changed">“Decline” became “Not now,” with a kind note and an easy way to offer another time</td></tr>
+              <tr><td data-label="What I heard">“Shared interests” read like overlap, not a filter</td><td data-label="What changed">Added a “Find your people” header and renamed it “Interests”</td></tr>
+              <tr><td data-label="What I heard">What shows once a coffee chat is confirmed?</td><td data-label="What changed">A chat-time pill on the attendee row and a card on Home</td></tr>
+              <tr><td data-label="What I heard">Professionals need a quick way to propose another time</td><td data-label="What changed">“Suggest another time” on requests, plus “Free then · panel at 2:30”</td></tr>
+              <tr><td data-label="What I heard">The lock icon was confusing at first</td><td data-label="What changed">A countdown with a plain-language explainer</td></tr>
+              <tr><td data-label="What I heard">Make the conference tappable for context</td><td data-label="What changed">A conference details sheet with the schedule and Add to calendar</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="pj-section" id="takeaways">
+          <p class="pj-label">Takeaways</p>
+          <div class="pj-takeaways pj-takeaways--three">
+            <div class="pj-take pj-take--wide">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h8M12 8l4 4-4 4"/><circle cx="12" cy="12" r="9"/></svg></span>
+              <p class="pj-take-title">One app can hold two mindsets</p>
+              <p class="pj-take-body">Students needed guidance and professionals needed brevity. Designing both sides together kept every student feature honest about the time it asks of someone else.</p>
+            </div>
+            <p class="pj-take-group">What’s next</p>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14M5 12h9M5 17h5"/></svg></span>
+              <p class="pj-take-title">Clean up the design</p>
+              <p class="pj-take-body">Shorter labels and fewer paragraphs, so each screen scans in seconds.</p>
+            </div>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 16l5-5 4 4 2-2 5 5"/></svg></span>
+              <p class="pj-take-title">Lead with visuals</p>
+              <p class="pj-take-body">More imagery, illustration and status colors, so the app explains itself.</p>
+            </div>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg></span>
+              <p class="pj-take-title">Build it for real</p>
+              <p class="pj-take-body">My first SwiftUI build worked but drifted from the design. Next time, the design system goes into code first.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <nav class="pj-next caption" aria-label="More projects">
+      <a href="index.html">← All work</a>
+      <a href="inquirer.html">Next: Philadelphia Inquirer →</a>
+    </nav>
+  </main>
+
+  <!-- Footer: Figma "Footer" (181:1097). One blurred, grainy blue circle that eases after the mouse -->
+  <footer class="footer" id="footer">
+    <img class="footer-blob" id="footerBlob" src="images/footer/footer-blob.svg" alt="" aria-hidden="true" />
+    <div class="footer-content">
+      <div class="footer-left">
+        <p class="h2">Made with coffees across NYC</p>
+        <p class="caption">Updated: December 2026</p>
+      </div>
+      <div class="footer-right">
+        <p class="h1">Let’s get in touch!</p>
+        <div class="footer-links caption">
+          <a href="mailto:lindsayliu@nyu.edu" data-link="email">Email</a>
+          <a href="#" data-link="linkedin">LinkedIn</a>
+          <a href="#" data-link="resume">Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="project.js"></script>
+</body>
+</html>

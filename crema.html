@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" class="crema-page">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crema — Lindsay Liu</title>
+  <meta name="description" content="Crema: coffee discovery made personal, playful and social." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora&family=Raleway&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="pj">
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <nav class="tabs" aria-label="Sections">
+        <span class="tabs-group">
+          <a class="tab is-on" href="index.html" aria-current="page">Projects</a>
+          <a class="tab" href="index.html#play">Play</a>
+        </span>
+        <a class="tab" href="index.html#about">About</a>
+      </nav>
+      <a class="brand" href="index.html" aria-label="Lindsay Liu — home"><img src="images/logo.png" alt="" /></a>
+    </div>
+  </header>
+
+  <main class="pj-main">
+    <section class="pj-intro pj-intro--meta-bottom">
+      <div class="pj-side">
+        <h1 class="h1">Crema</h1>
+        <p class="body">Coffee discovery made personal, playful, and social. Crema is a mobile app that helps coffee lovers find cafés that fit their taste, remember what they’ve tried, and talk with people who care as much as they do.</p>
+        <dl class="pj-meta">
+          <div><dt>Timeline</dt><dd>Oct 2026 – Nov 2026 (4 weeks)</dd></div>
+          <div><dt>Role</dt><dd>UX Design and Research</dd></div>
+          <div><dt>Collaborators</dt><dd>Annabel, Lindsay, Deven</dd></div>
+        </dl>
+      </div>
+      <div class="pj-col">
+        <div class="pj-hero"><video src="images/projects/crema/cover.mp4" poster="images/projects/crema/cover-poster.jpg" width="1520" height="960" autoplay muted loop playsinline aria-label="Three Crema screens: home and a community thread at the back, and in front a finger filters the map, pulls up nearby cafés and opens one"></video></div>
+      </div>
+    </section>
+
+    <div class="pj-body">
+      <aside class="pj-side">
+        <nav class="pj-toc caption" aria-label="On this page">
+          <p>On this page</p>
+          <ol>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#solution">Solution</a></li>
+            <li><a href="#research">My research process</a></li>
+            <li><a href="#design">Design process</a></li>
+            <li><a href="#takeaways">Takeaways</a></li>
+          </ol>
+        </nav>
+      </aside>
+      <div class="pj-col pj-sections">
+        <section class="pj-section" id="overview">
+          <p class="pj-label">Overview</p>
+          <h2 class="pj-title">In most coffee discovery experiences, details about the beans themselves are frequently left out of the conversation.</h2>
+          <div class="body"><p>Most discovery platforms focus on vibes and interior photos, making it difficult to find cafés based on bean quality or variety. As a team, we designed a full app concept to shift the focus back to the craft of coffee and the conversations around it. My primary focus included conducting the landscape analysis, crafting the user persona, and designing the home page, map view, and the café logging flow.</p></div>
+        </section>
+        <section class="pj-section" id="solution">
+          <p class="pj-label">Solution</p>
+          <h2 class="pj-title">A bean-first coffee app connecting enthusiasts through bean quality, personal logs, and shared knowledge.</h2>
+          <div class="body"><p>Our app fills the gap for bean-focused discovery by pairing detailed bean profiles with café listings, making it easy to find spots based on the specific coffees they serve. A built-in community forum lets people ask questions and share insights about beans at different locations, while a personal logging feature allows users to track what they ordered, where they had it, and when.</p></div>
+          <div class="pj-feature" id="feature-forum">
+            <p class="pj-label">Key feature 1</p>
+            <h3 class="pj-title pj-title--sm">Ask the coffee community</h3>
+            <div class="pj-feature-screen"><video class="pj-screen" src="images/projects/crema/crema-asking-a-forum-question.mp4" width="780" height="1688" autoplay muted loop playsinline preload="metadata" aria-label="Phone recording: asking a question in the Crema community forum"></video></div>
+          </div>
+          <div class="pj-feature" id="feature-review">
+            <p class="pj-label">Key feature 2</p>
+            <h3 class="pj-title pj-title--sm">Post a review</h3>
+            <div class="pj-feature-screen"><video class="pj-screen" src="images/projects/crema/crema-adding-a-review.mp4" width="780" height="1688" autoplay muted loop playsinline preload="metadata" aria-label="Phone recording: filling in a coffee review, then saving and posting it"></video></div>
+          </div>
+          <div class="pj-feature" id="feature-quiz">
+            <p class="pj-label">Key feature 3</p>
+            <h3 class="pj-title pj-title--sm">Build your coffee profile</h3>
+            <div class="pj-feature-screen"><video class="pj-screen" src="images/projects/crema/crema-new-user-2-coffee-profile.mp4" width="780" height="1688" autoplay muted loop playsinline preload="metadata" aria-label="Phone recording: answering the coffee profile quiz and seeing the results"></video></div>
+          </div>
+        </section>
+        <section class="pj-section" id="research">
+          <p class="pj-label">My research process</p>
+          <h3 class="pj-title pj-title--sm">Landscape analysis</h3>
+          <div class="body"><p>Existing tools for coffee lovers fall into three fragmented categories: specialty coffee apps (Beany, Roasters, Tasting Grounds) offer deep knowledge but lack accessibility, discovery, and community; location platforms (Google Maps, Yelp) excel at search but bury coffee-specific details under general reviews; and social platforms (Reddit, Instagram, TikTok) host authentic conversations that are difficult to organize into actionable café searches.</p></div>
+          <figure class="pj-fig pj-tools"><img src="images/projects/crema/landscape-tools.jpg" alt="Screens from three groups of tools: coffee apps, discovery and social platforms" loading="lazy" /><figcaption><span>Beany, Roasters, Tasting Grounds</span><span>Google Maps, Yelp</span><span>Reddit, Instagram, TikTok</span></figcaption></figure>
+          <div class="body"><p>To bridge these gaps, I also looked to familiar discovery products for inspiration. Drawing on Beli for friend-based recommendations, Maps for intuitive location filtering, and Spotify for tailoring suggestions around personal taste and activity.</p></div>
+          <figure class="pj-fig"><img src="images/projects/crema/landscape-inspiration.jpg" alt="Screens from Beli, Maps and Spotify" loading="lazy" /></figure>
+        </section>
+        <section class="pj-section pj-section--sub" id="user-insights">
+          <p class="pj-label">User insights</p>
+          <div class="pj-persona">
+            <img src="images/projects/crema/persona-maya.jpg" alt="Illustration of Maya, the user persona" loading="lazy" />
+            <div class="pj-persona-text">
+              <p class="pj-label">User persona</p>
+              <p class="pj-title pj-title--sm">Meet Maya. She knows what she tastes.</p>
+              <p class="pj-change-text">“Life’s too short for burnt beans and solo cups. Better coffee makes the day so much better.”</p>
+              <dl class="pj-persona-list body">
+                <div><dt>Knows her palate</dt><dd>Notices processing methods, roast level, acidity and flavour notes.</dd></div>
+                <div><dt>Wants her people</dt><dd>Friends who happily discuss beans and brewing without making it feel clinical.</dd></div>
+                <div><dt>Wants a memory</dt><dd>One place to recall coffees, cafés, recommendations and friends’ discoveries.</dd></div>
+              </dl>
+            </div>
+          </div>
+        </section>
+        <section class="pj-section pj-section--sub" id="problem-statement">
+          <div class="pj-hmw">
+            <p class="pj-label">Problem statement</p>
+            <p class="pj-title">How might we help coffee drinkers discover cafés based on the specific beans and tasting notes they enjoy?</p>
+          </div>
+        </section>
+        <section class="pj-section" id="design">
+          <p class="pj-label">Design process</p>
+          <h3 class="pj-title pj-title--sm">What if discovering coffee was shaped by the people who love it?</h3>
+          <figure class="pj-fig"><img src="images/projects/crema/idea-concept.jpg" alt="Three connected steps: build your coffee profile, find a café that fits, join the conversation" loading="lazy" /></figure>
+        </section>
+        <section class="pj-section pj-section--sub" id="proof-of-concept">
+          <p class="pj-label">Proof of concept</p>
+          <div class="pj-walk">
+            <video class="pj-walk-phone" src="images/projects/crema/crema-walkthrough-recommendation.mp4" width="780" height="1688" autoplay muted loop playsinline preload="metadata" aria-label="Phone recording: opening a café from Home, reading its taste match, then switching to the Friends tab"></video>
+            <ol class="pj-steps">
+              <li data-from="0" data-to="3.1" data-x="88" data-y="210"><p class="pj-step-title">Photography first</p><p class="body">Coffee and café context are visible immediately.</p></li>
+              <li data-from="4.1" data-to="7.4" data-x="366" data-y="623"><p class="pj-step-title">Relevant information</p><p class="body">Coffee details and taste fit, only where actually shown.</p></li>
+              <li data-from="8.5" data-to="12.8" data-x="16" data-y="524"><p class="pj-step-title">Separate content modes</p><p class="body">For You and Friends each have a clear place instead of being mixed together.</p></li>
+            </ol>
+          </div>
+          <div class="pj-walk">
+            <video class="pj-walk-phone" src="images/projects/crema/crema-walkthrough-discovery.mp4" width="780" height="1688" autoplay muted loop playsinline preload="metadata" aria-label="Phone recording: filtering the map by roast, pulling up the list of nearby cafés, then opening a café page"></video>
+            <ol class="pj-steps">
+              <li data-from="0" data-to="3.4" data-x="12" data-y="135"><p class="pj-step-title">Personal relevance</p><p class="body">Filter the map by the coffee you like, such as light roast.</p></li>
+              <li data-from="4.8" data-to="7.9" data-x="292" data-y="396"><p class="pj-step-title">Find nearby</p><p class="body">Pull up the list to compare cafés by taste notes and distance.</p></li>
+              <li data-from="10" data-to="13.1" data-x="14" data-y="270"><p class="pj-step-title">Inspect a café</p><p class="body">Open a café to see its match, top drinks and friends’ visits.</p></li>
+            </ol>
+          </div>
+          <div class="pj-walk">
+            <video class="pj-walk-phone" src="images/projects/crema/crema-walkthrough-community.mp4" width="780" height="1688" autoplay muted loop playsinline preload="metadata" aria-label="Phone recording: reading a community thread, asking a question, then returning to the answers"></video>
+            <ol class="pj-steps">
+              <li data-from="0" data-to="3" data-x="14" data-y="430"><p class="pj-step-title">Browse a thread</p><p class="body">Read the question, the setup behind it and the answers.</p></li>
+              <li data-from="6" data-to="9" data-x="374" data-y="513"><p class="pj-step-title">Ask a question</p><p class="body">Share a photo and your own setup, then post.</p></li>
+              <li data-from="11.1" data-to="14.2" data-x="14" data-y="440"><p class="pj-step-title">Reply &amp; return</p><p class="body">See similar answered questions, then go back to the thread.</p></li>
+            </ol>
+          </div>
+        </section>
+        <section class="pj-section pj-section--sub" id="sitemaps">
+          <p class="pj-label">Sitemaps</p>
+          <figure class="pj-fig"><a class="pj-sheet" href="images/projects/crema/sitemap-full.jpg" aria-label="Open the sitemap full size"><img src="images/projects/crema/sitemap-full.jpg" alt="Crema sitemap: onboarding, welcome, map, log, community, profile and global pages" loading="lazy" /></a><figcaption>Click the sitemap to see it full size</figcaption></figure>
+        </section>
+        <section class="pj-section pj-section--sub" id="design-system">
+          <p class="pj-label">Design system</p>
+          <figure class="pj-fig"><img src="images/projects/crema/design-system.jpg" alt="Crema design system: Switzer, Departure Mono and Gochi Hand type, colours, filters, toggles and buttons" loading="lazy" /></figure>
+        </section>
+        <section class="pj-section pj-section--sub" id="iterations">
+          <p class="pj-label">Iterations</p>
+          <h3 class="pj-title pj-title--sm">Making each next step clearer</h3>
+          <div class="body"><p>The first home screen had too many competing jobs, with personal picks, nearby cafés, friends and discussions all asking for attention. After exploring two alternatives, we separated content by intent into For You and Friends.</p></div>
+          <figure class="pj-fig"><img src="images/projects/crema/iterations-home.jpg" alt="Home screen iterations: the original blue home, two explorations, and the For You and Friends decision" loading="lazy" /></figure>
+          <div class="body"><p>We printed the wireframes and critiqued them together. In the coffee profile, the notes led us to focus the questionnaire: a clear back button, a Continue button that stays grey until a question is answered, and no bottom navigation to distract along the way. We also made it easier to start a post in the community and separated café information from logging.</p></div>
+          <div class="pj-duo pj-duo--critique">
+            <figure class="pj-fig"><img src="images/projects/crema/critique-sticky-notes.jpg" alt="Printed coffee profile wireframes covered in handwritten notes and sticky notes" loading="lazy" /></figure>
+            <figure class="pj-fig"><a class="pj-sheet" href="images/projects/crema/critique-annotated.jpg" aria-label="Open the annotated wireframes full size"><img src="images/projects/crema/critique-annotated.jpg" alt="Coffee profile wireframes with the requested changes marked in red" loading="lazy" /></a></figure>
+          </div>
+        </section>
+        <section class="pj-section" id="takeaways">
+          <p class="pj-label">Takeaways</p>
+          <div class="pj-takeaways pj-takeaways--three">
+            <div class="pj-take pj-take--wide">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h2a2.5 2.5 0 0 1 0 5h-2"/><path d="M8 3v3M12 3v3"/></svg></span>
+              <p class="pj-take-title">From a coffee finder to an experience for people with taste</p>
+              <p class="pj-take-body">A broad, playful recommendation idea became a focused discovery and community experience. A crowded home became clearer paths, and a neutral look regained its personality.</p>
+            </div>
+            <p class="pj-take-group">What we’d test next</p>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+              <p class="pj-take-title">Recommendations</p>
+              <p class="pj-take-body">Can people tell why a café is recommended for their palate?</p>
+            </div>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span>
+              <p class="pj-take-title">Navigation</p>
+              <p class="pj-take-body">Can they move between Home, Explore and Community without confusion?</p>
+            </div>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span>
+              <p class="pj-take-title">Coffee profile</p>
+              <p class="pj-take-body">Does the questionnaire feel worth finishing?</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <nav class="pj-next caption" aria-label="More projects">
+      <a href="index.html">← All work</a>
+      <!-- goes back to syncro.html ("Next: Syncro →") once that case study is ready -->
+      <a href="inquirer.html">Next: Philadelphia Inquirer →</a>
+    </nav>
+  </main>
+
+  <!-- Footer: Figma "Footer" (181:1097). One blurred, grainy blue circle that eases after the mouse -->
+  <footer class="footer" id="footer">
+    <img class="footer-blob" id="footerBlob" src="images/footer/footer-blob.svg" alt="" aria-hidden="true" />
+    <div class="footer-content">
+      <div class="footer-left">
+        <p class="h2">Made with coffees across NYC</p>
+        <p class="caption">Updated: December 2026</p>
+      </div>
+      <div class="footer-right">
+        <p class="h1">Let’s get in touch!</p>
+        <div class="footer-links caption">
+          <a href="mailto:lindsayliu@nyu.edu" data-link="email">Email</a>
+          <a href="#" data-link="linkedin">LinkedIn</a>
+          <a href="#" data-link="resume">Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="project.js"></script>
+</body>
+</html>

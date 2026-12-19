@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Business of Scent — Lindsay Liu</title>
+  <meta name="description" content="An interactive data story about the $56 billion fragrance industry." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora&family=Raleway&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="pj">
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <nav class="tabs" aria-label="Sections">
+        <span class="tabs-group">
+          <a class="tab is-on" href="index.html" aria-current="page">Projects</a>
+          <a class="tab" href="index.html#play">Play</a>
+        </span>
+        <a class="tab" href="index.html#about">About</a>
+      </nav>
+      <a class="brand" href="index.html" aria-label="Lindsay Liu — home"><img src="images/logo.png" alt="" /></a>
+    </div>
+  </header>
+
+  <main class="pj-main">
+    <section class="pj-intro pj-intro--meta-bottom">
+      <div class="pj-side">
+        <h1 class="h1">The Business of Scent</h1>
+        <p class="body">An interactive data story about the business behind the bottle: how big the fragrance market is and where it’s growing, who new perfumes are made for, what they smell like, and the handful of companies that own the brands.</p>
+        <dl class="pj-meta">
+          <div><dt>Timeline</dt><dd>Fall 2026</dd></div>
+          <div><dt>Role</dt><dd>Designer &amp; developer</dd></div>
+          <div><dt>Type</dt><dd>Information design</dd></div>
+          <div><dt>Live story</dt><dd><a class="pj-live caption" href="https://l1ndsay05.github.io/Information-design/" target="_blank" rel="noopener">View the story <svg class="ext-arrow" viewBox="0 0 8 8" aria-hidden="true"><path d="M1 7 7 1M2.5 1H7v4.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div>
+        </dl>
+      </div>
+      <div class="pj-col">
+        <div class="pj-hero"><img src="images/projects/scent/perfume_cover2.gif" alt="The Business of Scent cover with floating perfume bottles" /></div>
+      </div>
+    </section>
+
+    <div class="pj-body">
+      <aside class="pj-side">
+        <nav class="pj-toc caption" aria-label="On this page">
+          <p>On this page</p>
+          <ol>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#problem">Problem</a></li>
+            <li><a href="#challenge">Challenge</a></li>
+            <li><a href="#solution">Solution</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#takeaways">Takeaways</a></li>
+          </ol>
+        </nav>
+      </aside>
+      <div class="pj-col pj-sections">
+        <section class="pj-section" id="overview">
+          <p class="pj-label">Overview</p>
+          <h2 class="pj-title">The illusion of choice in a $56 billion industry</h2>
+          <div class="body"><p>Every year the fragrance industry earns tens of billions of dollars as thousands of new perfumes hit the shelves. Scent has a unique power to trigger emotions and memories, and that pull keeps people buying.</p><p>This final project for Information Design follows the money, the size of the market, who new scents are made for, what they smell like, and who really owns them.</p></div>
+          <figure class="pj-fig"><img src="images/projects/scent/perfume_line.gif" alt="Line chart of worldwide fragrance revenue from 2018 to 2026, reaching $56.65B" loading="lazy" /></figure>
+        </section>
+        <section class="pj-section" id="problem">
+          <p class="pj-label">Problem</p>
+          <h2 class="pj-title">Is today’s boom in niche, gender-free perfume really just corporate rebranding?</h2>
+          <div class="body"><p>I started with five questions:</p></div><ul class="body"><li>How big is the fragrance market, and where is it heading?</li><li>Which countries drive that growth?</li><li>How has the number of new perfumes changed, and who are they made for?</li><li>What are the most common notes in perfumes?</li><li>Which big companies own which perfume brands?</li></ul><div class="body"><p>The answers are hidden across market reports, fragrance databases and corporate brand lists.</p></div>
+          <figure class="pj-fig"><img src="images/projects/scent/perfume_radar.gif" alt="Radar chart showing Givaudan, dsm-firmenich, Symrise and IFF holding 52% of the flavors and fragrances market" loading="lazy" /></figure>
+        </section>
+        <section class="pj-section" id="challenge">
+          <p class="pj-label">Challenge</p>
+          <h2 class="pj-title">Making 24,053 perfumes readable</h2>
+          <div class="body"><p>The brief asked for at least seven charts, twelve sources and a substantial dataset, all tied together by a clear point of view. The hardest part was the scent data itself: every perfume has a family, a main accord and a top note, and showing how they connect without a wall of labels took several rounds.</p></div>
+          <figure class="pj-fig"><img src="images/projects/scent/perfume_sankey.gif" alt="Sankey diagram from scent family to main accord to top note" loading="lazy" /></figure>
+          <figure class="pj-fig"><img src="images/projects/scent/perfume_treemap.gif" alt="Bubble chart of main accords across all 24,053 perfumes, colored by scent family and split by gender" loading="lazy" /></figure>
+        </section>
+        <section class="pj-section" id="solution">
+          <p class="pj-label">Solution</p>
+          <h2 class="pj-title">A scrollytelling story readers can play with</h2>
+          <div class="body"><p>The story unfolds as you scroll, and asks readers to take part along the way: draw your guess for where revenue goes by 2031, sketch each country’s growth, then drag well-known perfumes onto the company that owns them.</p></div>
+          <figure class="pj-fig"><img src="images/projects/scent/perfume_company.gif" alt="Perfume bottles sized by how many perfumes each parent company owns, with well-known perfumes to drag onto their owner" loading="lazy" /></figure>
+        </section>
+        <section class="pj-section" id="process">
+          <p class="pj-label">Process</p>
+          <h2 class="pj-title">From questions to a working story</h2>
+          <div class="body"><p>I mapped the story like a perfume: top notes as the hook (why everyone is buying), heart notes as the core data (taste and gender), and base notes for what lingers (who is behind the bottle). A first draft with placeholder charts and text came first, then the data was cleaned and each chart built and refined.</p><p>The data comes from Statista Market Insights, Parfumo release counts, Fragrantica and Kaggle perfume datasets, and the brand lists of L’Oréal, LVMH, Puig and others.</p></div>
+          <div class="pj-duo">
+          <figure class="pj-fig flipbook" id="flipbook" role="group" aria-roledescription="flip book" aria-label="Sketchbook pages">
+            <div class="fb-row">
+            <button class="fb-btn" type="button" data-dir="-1" aria-label="Previous page">←</button>
+            <div class="fb-stage" tabindex="0">
+              <div class="fb-book">
+              <div class="fb-leaf"><div class="fb-face fb-front"><img src="images/projects/scent/page1.jpg" alt="Sketchbook page 1: brainstorming map of perfume topics, from top notes and new launches to conglomerate companies" loading="lazy" /></div><div class="fb-face fb-back"><img src="images/projects/scent/page2.jpg" alt="Sketchbook page 2" loading="lazy" /></div></div>
+              <div class="fb-leaf"><div class="fb-face fb-front"><img src="images/projects/scent/page3.jpg" alt="Sketchbook page 3" loading="lazy" /></div></div>
+              </div>
+            </div>
+            <button class="fb-btn" type="button" data-dir="1" aria-label="Next page">→</button>
+            </div>
+            <a class="pj-live caption" href="https://docs.google.com/document/d/17qyZv0JNvxAgOgiXExR0_oy-Pc6DFObGWuRgf0IDqYY/edit?usp=sharing" target="_blank" rel="noopener">View the planning doc <svg class="ext-arrow" viewBox="0 0 8 8" aria-hidden="true"><path d="M1 7 7 1M2.5 1H7v4.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </figure>
+          <figure class="pj-fig">
+            <a class="pj-sheet" href="https://docs.google.com/spreadsheets/d/10_Ti9r4OJ4kd0tACIZJUF7aXJN_k2o9vtCmE6Zw7WyI/edit?usp=sharing" target="_blank" rel="noopener"><img src="images/projects/scent/page4.png" alt="The cleaned perfume dataset in Google Sheets, with brand, parent company, country, gender, rating, year and notes for each perfume" loading="lazy" /></a>
+            <a class="pj-live caption" href="https://docs.google.com/spreadsheets/d/10_Ti9r4OJ4kd0tACIZJUF7aXJN_k2o9vtCmE6Zw7WyI/edit?usp=sharing" target="_blank" rel="noopener">View the datasets <svg class="ext-arrow" viewBox="0 0 8 8" aria-hidden="true"><path d="M1 7 7 1M2.5 1H7v4.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </figure>
+          </div>
+        </section>
+        <section class="pj-section" id="takeaways">
+          <p class="pj-label">Takeaways</p>
+          <h2 class="pj-title">The most carefully crafted note is discovery</h2>
+          <div class="body"><p>What surprised me most was how concentrated the industry is. Labels have shed their gender binaries and storytelling has moved from celebrity glamour to apothecary craft, but the power behind the bottle is as concentrated as ever.</p><p>Perfume is also deeply individual: the same bottle smells different on every person, because a scent reacts with the chemistry of the skin it’s worn on.</p></div>
+          <p class="pj-take-group">Future</p>
+          <div class="pj-takeaways pj-takeaways--three">
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7 15h10"/></svg></span>
+              <p class="pj-take-title">Chemical composition</p>
+              <p class="pj-take-body">Break down what’s inside a bottle, from the molecules behind each note to how they’re blended.</p>
+            </div>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8l1.5 1.5L12 7M8 15l1.5 1.5L12 14M14 8.5h3M14 15.5h3"/></svg></span>
+              <p class="pj-take-title">Personalized quiz</p>
+              <p class="pj-take-body">Match readers to scents through a short quiz about the notes and moods they’re drawn to.</p>
+            </div>
+            <div class="pj-take">
+              <span class="pj-take-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span>
+              <p class="pj-take-title">Scent on skin</p>
+              <p class="pj-take-body">Show visually how skin’s oil, pH, temperature and bacteria change the way a scent wears.</p>
+            </div>
+          </div>
+
+        </section>
+      </div>
+    </div>
+
+    <nav class="pj-next caption" aria-label="More projects">
+      <a href="index.html">← All work</a>
+      <a href="crema.html">Next: Crema →</a>
+    </nav>
+  </main>
+
+  <!-- Footer: Figma "Footer" (181:1097). One blurred, grainy blue circle that eases after the mouse -->
+  <footer class="footer" id="footer">
+    <img class="footer-blob" id="footerBlob" src="images/footer/footer-blob.svg" alt="" aria-hidden="true" />
+    <div class="footer-content">
+      <div class="footer-left">
+        <p class="h2">Made with coffees across NYC</p>
+        <p class="caption">Updated: December 2026</p>
+      </div>
+      <div class="footer-right">
+        <p class="h1">Let’s get in touch!</p>
+        <div class="footer-links caption">
+          <a href="mailto:lindsayliu@nyu.edu" data-link="email">Email</a>
+          <a href="#" data-link="linkedin">LinkedIn</a>
+          <a href="#" data-link="resume">Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="project.js"></script>
+</body>
+</html>

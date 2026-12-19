@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lindsay Liu — Product Designer</title>
+  <meta name="description" content="Lindsay Liu is a product designer focused on turning complex systems into intuitive experiences." />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora&family=Raleway&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Sticky header (Figma "Header"): Work / Play left, logo centre, About right.
+       The green line under the active tab slides between them (script.js). -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <nav class="tabs" id="tabs" role="tablist" aria-label="Sections">
+        <span class="tabs-group">
+          <button class="tab" role="tab" data-tab="work" id="tab-work">Projects</button>
+          <button class="tab" role="tab" data-tab="play" id="tab-play">Play</button>
+        </span>
+        <button class="tab" role="tab" data-tab="about" id="tab-about">About</button>
+        <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+      </nav>
+      <a class="brand" id="brand" href="#work" aria-label="Lindsay Liu — home"><img src="images/logo.png" alt="" /></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+      <h1 class="hero-name">Lindsay Liu</h1>
+      <p class="tagline" id="tagline">Product designer focused on turning complex systems into intuitive experiences</p>
+      <p class="hero-status caption">
+        <img class="hero-star" src="images/mini-star.png" alt="" width="25" height="25" />
+        <span>Currently <a href="https://www.cushmanwakefield.com/en/united-states" target="_blank" rel="noopener">Cushman &amp; Wakefield<svg class="ext-arrow" viewBox="0 0 8 8" aria-hidden="true"><path d="M1 7 7 1M2.5 1H7v4.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>, <a href="https://www.inquirer.com/" target="_blank" rel="noopener">Philadelphia Inquirer<svg class="ext-arrow" viewBox="0 0 8 8" aria-hidden="true"><path d="M1 7 7 1M2.5 1H7v4.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span>
+      </p>
+      </div>
+      <img class="hero-logo" src="images/logo/logo_right.png" alt="" width="208" height="208" />
+    </section>
+
+    <!-- WORK -->
+    <section class="panel" id="panel-work" role="tabpanel" aria-labelledby="tab-work">
+      <div class="work-grid">
+        <a class="project-card" id="proj-inquirer" href="inquirer.html">
+          <div class="project-img"><video src="images/projects/inquirer/cover.mp4" poster="images/projects/inquirer/cover-poster.jpg" width="1280" height="832" autoplay muted loop playsinline aria-label="The Philadelphia Inquirer app: a finger taps through the Near me card, a local story and the bookmark"></video></div>
+          <div class="project-meta">
+            <h3 class="project-title">Philadelphia Inquirer</h3>
+            <p class="project-type caption">Local News Feature</p>
+            <ul class="project-tags" aria-label="Project type"><li>User research</li><li>Mobile app</li><li>1→n</li></ul>
+          </div>
+        </a>
+        <a class="project-card" id="proj-scent" href="scent.html">
+          <div class="project-img project-img--framed"><img src="images/projects/scent/perfume_cover2.gif" alt="The Business of Scent" loading="lazy" /></div>
+          <div class="project-meta">
+            <h3 class="project-title">The Business of Scent</h3>
+            <p class="project-type caption">Data visualization in perfume industry</p>
+            <ul class="project-tags" aria-label="Project type"><li>Data visualization</li><li>Research</li><li>Web</li></ul>
+          </div>
+        </a>
+        <a class="project-card" id="proj-crema" href="crema.html">
+          <div class="project-img"><video src="images/projects/crema/cover.mp4" poster="images/projects/crema/cover-poster.jpg" width="1520" height="960" autoplay muted loop playsinline aria-label="Three Crema screens: home and a community thread at the back, and in front a finger filters the map, pulls up nearby cafés and opens one"></video></div>
+          <div class="project-meta">
+            <h3 class="project-title">Crema</h3>
+            <p class="project-type caption">Cafe searching app design</p>
+            <ul class="project-tags" aria-label="Project type"><li>Mobile app</li><li>0→1</li></ul>
+          </div>
+        </a>
+        <!-- Syncro is "Coming soon": the case study (syncro.html) is kept but not linked.
+             To relaunch: change this card's outer div back to <a class="project-card" id="proj-syncro" href="syncro.html">,
+             remove .soon-cover, and point crema.html's "Next" link back to syncro.html. -->
+        <div class="project-card project-card--soon" id="proj-syncro">
+          <div class="project-img"><div class="sy-cover"><video src="images/projects/syncro/cover.mp4" poster="images/projects/syncro/cover-poster.jpg" width="1520" height="960" autoplay muted loop playsinline aria-label="Syncro app, two phones side by side: a student filters attendees and finds someone to message, while a professional suggests another time for a coffee chat"></video></div><div class="soon-cover"><span class="soon-label">Coming soon</span></div></div>
+          <div class="project-meta">
+            <h3 class="project-title">Syncro</h3>
+            <p class="project-type caption">Real estate networking app design</p>
+            <ul class="project-tags" aria-label="Project type"><li>User research</li><li>Design system</li><li>Mobile app</li><li>0→1</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAY: rows of 3, every image keeps its own aspect ratio (width depends on the project) -->
+    <section class="panel" id="panel-play" role="tabpanel" aria-labelledby="tab-play" hidden>
+      <!-- intro line and cow playground the line sits top left, over the centred playground (70%) -->
+      <div class="play-top">
+        <p class="tagline">My babies → a collection of projects, <br />explorations, and work</p>
+        <div class="park" id="park"></div>
+      </div>
+      <div class="play-body" id="playBody"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" hidden>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="h1 about-intro">I’m currently an undergrad student <span class="emoji" aria-hidden="true">🧑‍🎓</span> at <img class="nyu-logo" src="images/nyu-logo.svg" alt="NYU" /> IMA, where I design <span class="emoji" aria-hidden="true">🎨</span> interfaces and data stories.</h2>
+          <div class="body about-copy">
+            <p>I design to make complex information legible, translating concepts into clear visuals that just make life easier. My work builds on a background in fine art, physical media, and strategic marketing, where I learned to weave emotional storytelling into everything I build.</p>
+            <p>Outside the design world, I’m usually collecting perfumes, discovering new restaurants, and exploring art mediums.</p>
+            <p>Nice to meet you!</p>
+          </div>
+          <div class="about-links caption">
+            <a href="#" data-link="resume">Resume</a>
+            <a href="mailto:lindsayliu@nyu.edu" data-link="email">Email</a>
+            <a href="#" data-link="linkedin">LinkedIn</a>
+            <a href="#" data-link="beli">Beli</a>
+          </div>
+        </div>
+        <div class="about-carousel" data-carousel></div>
+      </div>
+
+      <!-- dashed divider with square markers, like the graph's links -->
+      <div class="divider" aria-hidden="true"><span></span><span></span><span></span></div>
+
+      <div class="experience" id="experience">
+        <h2 class="h1">Experience</h2>
+        <div class="exp-row">
+          <div class="exp-card">
+            <button type="button" class="exp-img contain exp-img--white exp-open" data-modal="modal-pi" aria-label="More about the Philadelphia Inquirer"><img src="images/inquirer.png" alt="Philadelphia Inquirer" style="width:194px;height:107px" loading="lazy" /></button>
+            <div class="exp-text"><p class="caption">Philadelphia Inquirer</p><p class="body">UX Research &amp; Design (Contract)</p></div>
+          </div>
+          <div class="exp-card">
+            <button type="button" class="exp-img cover exp-open" data-modal="modal-cw" aria-label="More about Cushman &amp; Wakefield"><img src="images/cw.jpg" alt="Cushman & Wakefield" loading="lazy" /></button>
+            <div class="exp-text"><p class="caption">Cushman &amp; Wakefield</p><p class="body">Equity, Debt &amp; Structured Finance Graphic Design</p></div>
+          </div>
+          <div class="exp-card">
+            <button type="button" class="exp-img contain exp-open" data-modal="modal-ux" aria-label="More about NYU UX Club"><img src="images/uxc.png" alt="NYU UX Club" style="width:190px;height:104px" loading="lazy" /></button>
+            <div class="exp-text"><p class="caption">NYU UX Club</p><p class="body">VP of Events and Outreach</p></div>
+          </div>
+          <div class="exp-card">
+            <button type="button" class="exp-img cover exp-open" data-modal="modal-nyu" aria-label="More about NYU Schack Institute"><img src="images/schack.png" alt="NYU Schack Institute" loading="lazy" /></button>
+            <div class="exp-text"><p class="caption">NYU Schack Institute</p><p class="body">Brand &amp; Marketing</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider" aria-hidden="true"><span></span><span></span><span></span></div>
+
+      <div class="scents">
+        <div class="scents-intro">
+        <h2 class="h2">My favourite scents</h2>
+        <div class="body scents-copy">
+          <p>Scents are heavily associated by memory, here are my favourite scents remind me of specific locations!</p>
+          <p>Click on my perfumes!</p>
+        </div>
+        </div>
+        <!-- Perfume map: each bottle sits on the city it reminds me of; hover (or tap) to enlarge and see its name -->
+        <div class="scent-map">
+          <img class="scent-map-img" src="images/world-map.png" alt="World map" />
+          <button class="perfume" type="button" style="--x:19.5%;--y:41%">
+            <img src="images/perfume-elorea.png" alt="" />
+            <span class="perfume-label"><span class="caption">Hazy Blue by Elorea</span><span class="body">(NYC, USA)</span></span>
+          </button>
+          <button class="perfume" type="button" style="--x:46.9%;--y:38.4%">
+            <img src="images/perfume-diptyque.png" alt="" />
+            <span class="perfume-label"><span class="caption">Doson by Diptyque</span><span class="body">(Paris, France)</span></span>
+          </button>
+          <button class="perfume" type="button" style="--x:80.6%;--y:48%">
+            <img src="images/perfume-lore.png" alt="" />
+            <span class="perfume-label"><span class="caption">Lovely by Lore</span><span class="body">(Nanjing, China)</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: Figma "Footer" (181:1097). One blurred, grainy blue circle that eases after the mouse -->
+  <footer class="footer" id="footer">
+    <img class="footer-blob" id="footerBlob" src="images/footer/footer-blob.svg" alt="" aria-hidden="true" />
+    <div class="footer-content">
+      <div class="footer-left">
+        <p class="h2">Made with coffees across NYC</p>
+        <p class="caption">Updated: December 2026</p>
+      </div>
+      <div class="footer-right">
+        <p class="h1">Let’s get in touch!</p>
+        <div class="footer-links caption">
+          <a href="mailto:lindsayliu@nyu.edu" data-link="email">Email</a>
+          <a href="#" data-link="linkedin">LinkedIn</a>
+          <a href="#" data-link="resume">Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Experience overlay: Figma frame Experience_CW (201:311) -->
+  <dialog class="exp-modal" id="modal-cw" aria-labelledby="modal-cw-title">
+    <div class="exp-slides" aria-roledescription="carousel" aria-label="Cushman &amp; Wakefield work">
+      <!-- every images/home file with "CW" in its name; .fit = whole image shown, .fill = cropped to fill -->
+      <div class="exp-track">
+        <figure class="exp-slide fit"><img src="images/home/CW_LinkedIn.png" alt="A Just Closed deal graphic and how it appears as a LinkedIn post" /></figure>
+        <figure class="exp-slide fit"><img src="images/home/CW_Summer.png" alt="Three iterations of the 2027 Summer Intern LinkedIn post" /></figure>
+        <figure class="exp-slide fill"><img src="images/home/CW_group.jpg" alt="The Equity, Debt &amp; Structured Finance team" /></figure>
+      </div>
+      <div class="exp-dots"></div>
+    </div>
+    <div class="exp-modal-text">
+      <h2 class="h1" id="modal-cw-title">Cushman &amp; Wakefield</h2>
+      <p class="body">Cushman &amp; Wakefield is my first ever internship, I worked on the Equity, Debt &amp; Structured Finance team, handling real estate data and models, turning them in legible graphs for print material and social media assets.</p>
+    </div>
+  </dialog>
+
+  <!-- Experience overlay: Figma frame Experience_UX (270:352) -->
+  <dialog class="exp-modal" id="modal-ux" aria-labelledby="modal-ux-title">
+    <div class="exp-slides" aria-roledescription="carousel" aria-label="NYU UX Club photos">
+      <div class="exp-track">
+        <figure class="exp-slide fill"><img src="images/home/uxc.JPG" alt="UX Club members in a Design Week photo booth strip" loading="lazy" /></figure>
+        <figure class="exp-slide fill"><img src="images/home/uxc2.JPG" alt="NYU UX Club event photo" loading="lazy" /></figure>
+        <figure class="exp-slide fill"><img src="images/home/uxc3.JPG" alt="NYU UX Club event photo" loading="lazy" /></figure>
+        <figure class="exp-slide fill"><img src="images/home/uxc4.JPG" alt="NYU UX Club event photo" loading="lazy" /></figure>
+      </div>
+      <div class="exp-dots"></div>
+    </div>
+    <div class="exp-modal-text">
+      <h2 class="h1" id="modal-ux-title">NYU UX Club</h2>
+      <p class="body">Meet my design family!! I found my community in the amazing people of UX Club. I started out as an Event Coordinator focusing on our larger flagship events, and now I am VP of Events and Outreach!</p>
+    </div>
+  </dialog>
+
+  <!-- Experience overlay: Figma frame Experience_NYU (270:358) -->
+  <dialog class="exp-modal" id="modal-nyu" aria-labelledby="modal-nyu-title">
+    <div class="exp-slides" aria-roledescription="carousel" aria-label="NYU Schack Institute work">
+      <div class="exp-track">
+        <figure class="exp-slide fill"><img src="images/home/nyu1.JPG" alt="Panel on stage at the 30th Annual REIT Symposium" loading="lazy" /></figure>
+        <figure class="exp-slide fit"><img src="images/home/nyu2.png" alt="Instagram posts for the Annual Conference on Capital Markets in Real Estate" loading="lazy" /></figure>
+        <figure class="exp-slide fill"><img src="images/home/nyu3.jpg" alt="Guests beside a branded award reception sign" loading="lazy" /></figure>
+      </div>
+      <div class="exp-dots"></div>
+    </div>
+    <div class="exp-modal-text">
+      <h2 class="h1" id="modal-nyu-title">NYU Schack Institute</h2>
+      <p class="body">In event marketing and branding at NYU Schack, I transformed physical spaces into branded event experiences. I owned the visual branding and spatial touchpoints both on site and through screens.</p>
+    </div>
+  </dialog>
+
+  <!-- Experience overlay: Figma frame Experience_PI (270:364) -->
+  <dialog class="exp-modal" id="modal-pi" aria-labelledby="modal-pi-title">
+    <div class="exp-slides" aria-roledescription="carousel" aria-label="Philadelphia Inquirer team photos">
+      <div class="exp-track">
+        <figure class="exp-slide fill"><img src="images/home/Pi1.JPG" alt="The Inquirer design team" loading="lazy" /></figure>
+        <figure class="exp-slide fill"><img src="images/home/PI2.jpg" alt="Philadelphia Inquirer project photo" loading="lazy" /></figure>
+        <figure class="exp-slide fill"><img src="images/home/PI3.JPG" alt="Philadelphia Inquirer project photo" loading="lazy" /></figure>
+        <figure class="exp-slide fill"><img src="images/home/PI4.JPG" alt="Philadelphia Inquirer project photo" loading="lazy" /></figure>
+      </div>
+      <div class="exp-dots"></div>
+    </div>
+    <div class="exp-modal-text">
+      <h2 class="h1" id="modal-pi-title">Philadelphia Inquirer</h2>
+      <p class="body">On a team contract with The Philadelphia Inquirer, our design team built a more accessible, intuitive local news tab. Alongside shared design work, I led user research and prototyped in Figma and Claude.</p>
+    </div>
+  </dialog>
+
+  <script src="common.js"></script>
+  <script src="script.js"></script>
+  <script src="carousel.js"></script>
+  <script src="park.js"></script>
+  <script src="exp-modal.js"></script>
+</body>
+</html>
