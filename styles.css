@@ -253,17 +253,37 @@ main {
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .project-card:hover .project-img img, .project-card:hover .project-img video { transform: scale(1.04); }
-.project-meta { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
-.project-title { font-family: var(--font-sans); font-size: 24px; line-height: 24px; } /* heading 2 */
-.project-type { font-family: var(--font-serif); font-size: 14px; color: var(--maroon); } /* caption style */
-.project-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 10px 0 0; padding: 0; list-style: none; }
+/* Figma "Overlay": on hover a wash in the cover's own background colour fades in at the top and bottom, the project-type pills along the top of the cover and the title and description along the bottom (15px in from the edges) */
+.project-img { position: relative; --cover-bg: #f4f1eb; }
+#proj-inquirer .project-img { --cover-bg: #f4f1eb; } /* cover video background */
+#proj-scent .project-img { --cover-bg: #dce3ea; }    /* .project-img--framed backdrop */
+#proj-crema .project-img { --cover-bg: #e7e1d8; }    /* feature-background photo, edges */
+#proj-syncro .project-img { --cover-bg: #f3f4f1; }   /* cover under the "Coming soon" wash */
+.project-overlay {
+  position: absolute; inset: 0; z-index: 2;
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 15px;
+  /* the cover's own background colour, solid at the top and bottom edges and clear through the middle */
+  background: linear-gradient(180deg, var(--cover-bg) 0%, transparent 25%, transparent 75%, var(--cover-bg) 100%);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+.project-card:hover .project-overlay,
+.project-card:focus-visible .project-overlay { opacity: 1; }
+@media (hover: none) { .project-overlay { opacity: 1; } } /* touch screens can't hover, so keep it showing */
+.project-meta { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.project-title { font-family: var(--font-sans); font-size: 24px; line-height: 1; color: var(--maroon); } /* heading 2 */
+.project-card .project-type { color: var(--maroon); } /* caption style (.caption), in maroon */
+.project-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0; padding: 0; list-style: none; }
 .project-tags li {
   padding: 3px 8px;
   border: 1px solid var(--green);
   border-radius: 25px;
+  background: rgba(229, 239, 193, 0.5); /* --green-light #e5efc1 at 50% */
   font-family: var(--font-sans);
   font-size: 14px;
-  color: #000;
+  color: var(--maroon);
 }
 .play-media--outlined { border: 0.5px solid var(--purple); }
 /* Figma "Perfume_CoverImage": the GIF sits on a blue-grey backdrop
@@ -799,6 +819,8 @@ a.tab { display: inline-flex; align-items: center; justify-content: center; }
 /* process: the sketchbook and the dataset sit side by side */
 .pj-duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 25px; align-items: center; }
 @media (max-width: 760px) { .pj-duo { grid-template-columns: 1fr; } }
+/* Scent process: the sketchbook and the dataset stacked, each the full width of the section */
+.pj-duo--stack { grid-template-columns: minmax(0, 1fr); gap: 40px; }
 .flipbook { align-items: stretch; }
 .fb-row { display: flex; align-items: center; gap: 6px; }
 .fb-stage { flex: 1 1 0; min-width: 0; perspective: 2200px; cursor: pointer; outline: none; }
@@ -1026,6 +1048,7 @@ html.is-leaving main, html.is-leaving .footer { animation: page-out 0.28s ease f
 .pj-fig--clear img { background: none; border-radius: 0; }
 .pj-title--sm { font-size: 19.2px; line-height: 1.25; } /* heading 2 at 0.8x */
 .pj-fig-pair + .pj-title--sm, .pj-readers + .pj-title--sm { margin-top: 55px; } /* + the section's 20px gap = 75px */
+#role .body + .pj-fig-pair { margin-top: 30px; } /* Inquirer research graphs: 50px below the role text (+ the section's 20px gap) */
 
 /* Final design: two reader walkthroughs on one white panel */
 .pj-readers { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 32px 40px 8px; background: #fff; border-radius: 10px; }
@@ -1056,6 +1079,11 @@ html.is-leaving main, html.is-leaving .footer { animation: page-out 0.28s ease f
 .pj-change { display: flex; flex-direction: column; gap: 20px; margin-top: 20px; }
 .pj-change-text { font-family: var(--font-serif); font-size: 18px; line-height: 1.35; color: var(--maroon); }
 .pj-readers--three { grid-template-columns: repeat(3, 1fr); }
+/* Inquirer problem: one screen recording, drawn smaller than the other phone screens */
+.pj-readers--single { grid-template-columns: 1fr; padding: 32px 40px; }
+.pj-readers--single .pj-reader { max-width: 200px; }
+.pj-readers--single .pj-screen { width: 100%; margin-left: 0; border-radius: 24px; }
+.pj-readers--single .pj-reader figcaption { padding-left: 0; text-align: center; }
 /* screens without a cropped shadow need more room at the bottom */
 .pj-readers:has(.pj-screen) { padding-bottom: 32px; }
 video.pj-screen { background: #fff; }
