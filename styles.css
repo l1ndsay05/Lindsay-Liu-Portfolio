@@ -139,6 +139,16 @@ main {
   transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 .brand:hover img { transform: rotate(-18.58deg) scale(1.12); }
+/* Home: hidden while the big logo is in view; the big logo flies up into this spot (script.js) */
+.brand.is-tucked { pointer-events: none; }
+.brand.is-tucked img { opacity: 0; transition: none; }
+.logo-flyer {
+  position: fixed; left: 0; top: 0; z-index: 101;
+  display: none; object-fit: contain;
+  transform-origin: 50% 50%;
+  pointer-events: none;
+  will-change: transform;
+}
 
 /* ---------- Hero: name + subheading ---------- */
 .hero {

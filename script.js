@@ -208,6 +208,7 @@ function setTab(name, { animate = true, updateHash = true } = {}) {
   // the name and the Currently / Prev. line only show on Work
   $$(".hero-name, .hero-status, .hero-logo").forEach((el) => (el.hidden = name !== "work"));
   $(".hero").hidden = name === "play";
+  if (typeof brandFlight === "function") brandFlight();
 
   // further down the page, jump back up so the new section starts under its name and subheading
   if (prev !== null && window.scrollY > 40) window.scrollTo(0, 0);
@@ -243,8 +244,98 @@ $("#brand").addEventListener("click", (e) => {
 
 addEventListener("hashchange", () => setTab(location.hash.slice(1) || "work", { updateHash: false }));
 
+/* ---------- Header logo: the big home logo flies up into it ----------
+   While the big logo on Projects is in view, the small header logo stays hidden. Scrolling down,
+   a copy of the big logo (same eyes) lifts off and shrinks into the header logo's spot, then hands
+   over to it; scrolling back up reverses the flight. Play / About have no big logo, so the header
+   logo just shows. */
+const brandFlight = (() => {
+  const hero = $(".hero-logo"), brand = $("#brand"), bar = $("#topbar");
+  if (!hero || !brand) return () => {};
+  const fly = document.createElement("img");
+  fly.className = "logo-flyer";
+  fly.alt = "";
+  fly.setAttribute("aria-hidden", "true");
+  document.body.appendChild(fly);
+  // ease in-out with a little "back" bounce: it dips back before lifting off and overshoots before settling
+  const BOUNCE = 1.2 * 1.525;
+  const ease = (u) => (u < 0.5
+    ? (Math.pow(2 * u, 2) * ((BOUNCE + 1) * 2 * u - BOUNCE)) / 2
+    : (Math.pow(2 * u - 2, 2) * ((BOUNCE + 1) * (u * 2 - 2) + BOUNCE) + 2) / 2);
+  const SLOW = 1 / 0.8; // flight speed 0.8x: it takes 1.25x as much scrolling
+  // the two bounces (the dip before lift-off and the overshoot before landing) run at 0.8x again:
+  // their stretch of the flight takes 1.25x as much scrolling, the glide in between keeps its pace
+  const B = BOUNCE / (2 * (BOUNCE + 1)); // share of the curve each bounce takes up
+  const BOUNCE_SLOW = 1 / 0.8;
+  const SPAN = 2 * B * BOUNCE_SLOW + (1 - 2 * B); // total length, in units of the old flight
+  const toCurve = (p) => { // scroll progress -> position on the bounce curve
+    const x = p * SPAN, wb = B * BOUNCE_SLOW;
+    if (x < wb) return x / BOUNCE_SLOW;
+    if (x < wb + 1 - 2 * B) return B + (x - wb);
+    return 1 - B + (x - wb - (1 - 2 * B)) / BOUNCE_SLOW;
+  };
+  const GROW = 0.2; // the logo swells to 1.2x during each bounce
+  const swell = (u) => (u < B ? Math.sin((Math.PI * u) / B) : u > 1 - B ? Math.sin((Math.PI * (u - 1 + B)) / B) : 0);
+  // Path, fixed on screen: from where the big logo rests at the top of the page it arches over to a point
+  // just below the header logo, then rises straight up into place. Beyond the ends (the bounces) it
+  // carries on along the same line: back past the start on the way in, up past the header logo on landing.
+  const RISE = 70; // px of straight climb at the end
+  function flightPath(x0, y0, x2, y2, e) {
+    const x1 = x2, y1 = Math.max(y2 + RISE, Math.min(y0, y2 + RISE)); // bottom of the climb
+    const cx = x1, cy = y0;                                   // arch: leaves sideways, arrives heading up
+    const bez = (t) => [(1 - t) * (1 - t) * x0 + 2 * (1 - t) * t * cx + t * t * x1, (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * cy + t * t * y1];
+    // split the travel by length so the speed stays even from the arch into the climb
+    let arc = 0, prev = [x0, y0];
+    for (let i = 1; i <= 24; i++) { const q = bez(i / 24); arc += Math.hypot(q[0] - prev[0], q[1] - prev[1]); prev = q; }
+    const total = arc + (y1 - y2), split = total ? arc / total : 0;
+    if (e <= 0) { const d = Math.hypot(cx - x0, cy - y0) || 1; const back = -e * total; return [x0 - ((cx - x0) / d) * back, y0 - ((cy - y0) / d) * back]; }
+    if (e < split) return bez(e / split);
+    return [x2, y1 - (e - split) * total]; // straight up (past y2 while overshooting)
+  }
+  const smooth = (u) => (u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2);
+  let raf = 0;
+  function update() {
+    raf = 0;
+    if (hero.hidden || !hero.offsetWidth) { // Play / About: no big logo
+      brand.classList.remove("is-tucked"); hero.style.visibility = ""; fly.style.display = "none";
+      return;
+    }
+    const size = hero.offsetWidth;
+    const r = hero.getBoundingClientRect();
+    const hx = r.left + r.width / 2, hy = r.top + r.height / 2; // big logo centre right now
+    const headerBottom = bar.getBoundingClientRect().bottom;
+    // flight starts as soon as the page scrolls and ends when the big logo's centre reaches the header line
+    const start = Math.max(hy + scrollY, headerBottom + 1), end = headerBottom;
+    const p = Math.min(1, Math.max(0, (start - hy) / ((start - end) * SLOW * SPAN)));
+    if (p <= 0) { // big logo in place
+      brand.classList.add("is-tucked"); hero.style.visibility = ""; fly.style.display = "none";
+      return;
+    }
+    if (p >= 1 || reduceMotion) { // landed: the header logo takes over
+      brand.classList.toggle("is-tucked", p < 1); hero.style.visibility = p < 1 ? "" : "hidden"; fly.style.display = "none";
+      return;
+    }
+    const b = brand.getBoundingClientRect(), bx = b.left + b.width / 2, by = b.top + b.height / 2;
+    const u = toCurve(p), e = ease(u);
+    const s = ((size + (35 - size) * smooth(u)) / size) * (1 + GROW * swell(u));
+    const [x, y] = flightPath(hx, hy + scrollY, bx, by, e);
+    brand.classList.add("is-tucked");
+    hero.style.visibility = "hidden";
+    fly.src = e > 0.9 ? brand.querySelector("img").src : hero.src; // keeps the big logo's eyes until the hand-over
+    fly.style.display = "block";
+    fly.style.width = fly.style.height = size + "px";
+    fly.style.transform = `translate(${(x - size / 2).toFixed(1)}px, ${(y - size / 2).toFixed(1)}px) scale(${s.toFixed(4)}) rotate(-18.58deg)`;
+  }
+  const queue = () => { if (!raf) raf = requestAnimationFrame(update); };
+  addEventListener("scroll", queue, { passive: true });
+  addEventListener("resize", queue);
+  return queue;
+})();
+
 /* ---------- Init ---------- */
 setTab(location.hash.slice(1) || "work", { animate: false, updateHash: false });
 onResize();
 addEventListener("resize", onResize);
 document.fonts && document.fonts.ready.then(() => placeIndicator(current, false));
+brandFlight();
+addEventListener("load", brandFlight);
